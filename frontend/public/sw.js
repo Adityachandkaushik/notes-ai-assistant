@@ -5,7 +5,7 @@ const STATIC_ASSETS = [
     '/manifest.json',
 ];
 
-// Install: cache static assets
+// Install: cache static assets    
 self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE_NAME).then((cache) => cache.addAll(STATIC_ASSETS))
